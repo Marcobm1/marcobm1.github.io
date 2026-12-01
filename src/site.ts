@@ -3,9 +3,9 @@
 
 export const SITE = {
   name: 'Marco Barrera Martín',
-  role: 'Cybersecurity engineer moving into AI safety',
+  role: 'Cybersecurity · AI Safety',
   description:
-    'Cybersecurity engineer in Seville moving into AI safety. Research on detecting and attributing AI agents, essays and notes.',
+    'Cybersecurity engineer in Seville working on AI safety. Research write-ups, essays and notes.',
   location: 'Seville, Spain',
 
   // Square photo at public/photo.jpg. Set to null to show a monogram instead.
@@ -24,15 +24,13 @@ export const SITE = {
 // Short bio for the home page. Each string is one paragraph.
 // Plain HTML is allowed (links, <strong>).
 export const BIO = [
-  `I'm a cybersecurity engineer working in a Security Operations Centre in Seville, where I detect and respond to security incidents. I'm now bringing that defensive mindset to <strong>AI safety</strong>.`,
-  `My focus is the independent detection of incidents caused by AI agents: honeypots that can tell when an autonomous agent is on the other side, what gives a honeypot away to an agent, and who is behind it.`,
+  `I'm a cybersecurity engineer working in a Security Operations Centre in Seville, where I detect and respond to security incidents. I also do independent research in <strong>AI safety</strong>.`,
+  `Currently investigating how AI agents recognise honeypots.`,
 ];
 
 // Currently doing (short, shown under the bio).
-export const NOW = [
-  "BlueDot Impact's AGI Strategy course",
-  'Apart Research sprints on threat modelling and agent attribution',
-];
+// Leave empty to hide the "Currently" box.
+export const NOW: string[] = [];
 
 // "Work" section: research, projects and roles. Newest first.
 export const WORK: {
