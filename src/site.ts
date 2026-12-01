@@ -24,7 +24,7 @@ export const SITE = {
 // Short bio for the home page. Each string is one paragraph.
 // Plain HTML is allowed (links, <strong>).
 export const BIO = [
-  `I'm a cybersecurity engineer working in a Security Operations Centre in Seville, where I detect and respond to security incidents. I also do independent research in <strong>AI safety</strong>.`,
+  `I'm a cybersecurity engineer working in Seville. I also do independent research in AI safety.`,
   `Currently investigating how AI agents recognise honeypots.`,
 ];
 
