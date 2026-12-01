@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getListing } from '../../lib/posts';
+
+const items = await getListing('articles');
+---
+
+<Base title="Writing" description="Research write-ups, project reports and longer essays.">
+  <section class="wrap section page-top">
+    <h1 class="page-title">Writing</h1>
+    <p class="section-intro">Research write-ups, project reports and longer essays.</p>
+    <PostList section="articles" items={items} empty="First write-up coming soon." />
+  </section>
+</Base>

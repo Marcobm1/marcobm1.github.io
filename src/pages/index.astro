@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { SITE, BIO, NOW, WORK, EDUCATION } from '../site';
+import { getListing } from '../lib/posts';
+
+const writing = (await getListing('articles')).slice(0, 3);
+const thinking = (await getListing('thoughts')).slice(0, 3);
+const initials = SITE.name
+  .split(' ')
+  .slice(0, 2)
+  .map((w) => w[0])
+  .join('');
+---
+
+<Base>
+  <section class="wrap hero">
+    <div class="hero-photo">
+      {
+        SITE.photo ? (
+          <img class="avatar" src={SITE.photo} alt={`Portrait of ${SITE.name}`} width="640" height="640" />
+        ) : (
+          <div class="avatar monogram" aria-hidden="true">{initials}</div>
+        )
+      }
+    </div>
+    <div class="hero-text">
+      <h1>{SITE.name}</h1>
+      <p class="kicker">{SITE.role} <span aria-hidden="true">·</span> {SITE.location}</p>
+      {BIO.map((p) => <p class="bio" set:html={p} />)}
+
+      {
+        NOW.length > 0 && (
+          <div class="now">
+            <span class="now-label">Currently</span>
+            <ul>
+              {NOW.map((n) => (
+                <li>{n}</li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+
+      <ul class="hero-links">
+        <li><a href={`mailto:${SITE.email}`}>Email</a></li>
+        {SITE.links.map((l) => <li><a href={l.href} rel="me">{l.label} <span aria-hidden="true">↗</span></a></li>)}
+        {SITE.cv && <li><a href={SITE.cv}>CV <span aria-hidden="true">↓</span></a></li>}
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap section" id="work">
+    <h2>Work</h2>
+    <ul class="work-list">
+      {
+        WORK.map((w) => (
+          <li>
+            <div class="work-head">
+              <h3>{w.href ? <a href={w.href}>{w.title}</a> : w.title}</h3>
+              <span class="when">{w.when}</span>
+            </div>
+            <p class="role">{w.role}</p>
+            <p>{w.summary}</p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h3 class="subhead">Education</h3>
+    <ul class="edu-list">
+      {
+        EDUCATION.map((e) => (
+          <li>
+            <div>
+              <strong>{e.title}</strong>
+              <span class="where">{e.where}</span>
+            </div>
+            <span class="when">{e.when}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="wrap section" id="writing">
+    <div class="section-head">
+      <h2>Writing</h2>
+      <a class="more" href="/writing/">All writing →</a>
+    </div>
+    <p class="section-intro">Research write-ups, project reports and longer essays.</p>
+    <PostList section="articles" items={writing} empty="First write-up coming soon." />
+  </section>
+
+  <section class="wrap section" id="thinking">
+    <div class="section-head">
+      <h2>Thinking</h2>
+      <a class="more" href="/thinking/">All thinking →</a>
+    </div>
+    <p class="section-intro">Notes, opinions and open letters. Some of them also in Spanish.</p>
+    <PostList section="thoughts" items={thinking} empty="Nothing here yet." />
+  </section>
+</Base>

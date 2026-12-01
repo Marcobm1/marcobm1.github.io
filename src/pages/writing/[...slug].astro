@@ -1,0 +1,15 @@
+---
+// One static page per article. getStaticPaths runs at build time and tells
+// Astro which URLs exist; there is no server deciding this at runtime.
+import PostPage from '../../components/PostPage.astro';
+import { getPosts, routeSlug } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts('articles');
+  return posts.map((post) => ({ params: { slug: routeSlug(post.id) }, props: { post } }));
+}
+
+const { post } = Astro.props;
+---
+
+<PostPage section="articles" post={post} />

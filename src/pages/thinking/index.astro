@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getListing } from '../../lib/posts';
+
+const items = await getListing('thoughts');
+---
+
+<Base title="Thinking" description="Notes, opinions and open letters.">
+  <section class="wrap section page-top">
+    <h1 class="page-title">Thinking</h1>
+    <p class="section-intro">Notes, opinions and open letters. Some of them also in Spanish.</p>
+    <PostList section="thoughts" items={items} empty="Nothing here yet." />
+  </section>
+</Base>

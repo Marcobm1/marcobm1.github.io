@@ -1,0 +1,16 @@
+---
+import { SITE } from '../site';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© {year} {SITE.name}</span>
+    <span class="footer-links">
+      {SITE.cv && <a href={SITE.cv}>CV</a>}
+      <a href={`mailto:${SITE.email}`}>Email</a>
+      {SITE.links.map((l) => <a href={l.href}>{l.label}</a>)}
+      <a href="/rss.xml">RSS</a>
+    </span>
+  </div>
+</footer>

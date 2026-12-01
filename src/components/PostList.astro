@@ -1,0 +1,51 @@
+---
+// A list of posts: date, title, short description and language links.
+// Used on the home page (latest few) and on the section index pages.
+import { formatDate, parseId, postUrl, readingTime, LANG_NAME, type Section, type Post } from '../lib/posts';
+
+interface Props {
+  section: Section;
+  items: { main: Post; others: Post[] }[];
+  empty?: string;
+}
+
+const { section, items, empty = 'Nothing here yet.' } = Astro.props;
+---
+
+{
+  items.length === 0 ? (
+    <p class="muted">{empty}</p>
+  ) : (
+    <ul class="post-list">
+      {items.map(({ main, others }) => {
+        const { lang } = parseId(main.id);
+        return (
+          <li>
+            <time datetime={main.data.date.toISOString()}>{formatDate(main.data.date)}</time>
+            <div>
+              <a class="post-title" href={postUrl(section, main.id)} lang={lang}>
+                {main.data.title}
+              </a>
+              {main.data.draft && <span class="badge">draft</span>}
+              {main.data.description && <p lang={lang}>{main.data.description}</p>}
+              <p class="meta">
+                {readingTime(main.body)} min read
+                {others.map((o) => {
+                  const l = parseId(o.id).lang;
+                  return (
+                    <>
+                      {' · '}
+                      <a href={postUrl(section, o.id)} hreflang={l}>
+                        {LANG_NAME[l]}
+                      </a>
+                    </>
+                  );
+                })}
+              </p>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  )
+}
