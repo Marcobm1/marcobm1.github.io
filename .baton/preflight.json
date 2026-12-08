@@ -1,0 +1,7 @@
+{
+  "checks": [
+    {"name": "astro build", "run": ["npm", "run", "build"], "timeout": 120},
+    {"name": "baton check", "run": ["{python}", "-I", "-m", "baton", "check", "STATUS.md",
+                                    "--base", "{base}", "--owner-tag", "{owner_tag}"], "timeout": 60}
+  ]
+}
