@@ -4,7 +4,7 @@ status: active
 priority: medium
 summary: "Web personal de Marco en https://marcobm1.github.io (Astro + GitHub Pages): bio, Writing, Thinking y CV."
 next: Escribir la carta abierta a los eurodiputados (GN-01) y los informes de los sprints de Apart al terminar cada uno
-updated: 2026-12-04
+updated: 2026-12-08
 updated_by: claude-code
 open_source: true
 tags: [web, astro, writing]
@@ -13,6 +13,7 @@ links:
 ---
 
 ## Hecho recientemente
+- 2026-12-08: comprobaciones previas al push para Baton (`.baton/preflight.json`).
 - 2026-12-04: dada de alta en Huo (este STATUS.md, AGENTS.md y copia local en el PC).
 - 2026-12-01: publicada con Astro + GitHub Pages; bio, Work, Education, Writing, Thinking y CV Europass.
 
@@ -35,4 +36,5 @@ links:
 - 2026-12-01: CV Europass en inglés (`public/cv.pdf`), sin foto ni teléfono.
 
 ## Registro
+- 2026-12-08 (claude-code): GN-187: añadido `.baton/preflight.json` (npm run build + baton check STATUS.md).
 - 2026-12-04 (claude-code): STATUS.md y AGENTS.md creados para darla de alta en Huo.
