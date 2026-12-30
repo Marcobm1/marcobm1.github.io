@@ -41,6 +41,7 @@ links:
 - 2026-12-01: CV Europass en inglés (`public/cv.pdf`), sin foto ni teléfono.
 
 ## Registro
+- 2026-12-30 (claude-code): la captura de Town Hall enseña las respuestas de Gemini, Codex y Claude y la conclusión.
 - 2026-12-30 (claude-code): Projects pasa a enseñar solo Town Hall, con texto a la izquierda y captura a la derecha.
 - 2026-12-30 (claude-code): sección Projects en la portada y en el menú. Build, 4 anchos (320 a 1280 px) y cero peticiones externas comprobados.
 - 2026-12-08 (claude-code): GN-187: añadido `.baton/preflight.json` (npm run build + baton check STATUS.md).
