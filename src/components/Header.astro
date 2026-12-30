@@ -2,12 +2,14 @@
 import { SITE } from '../site';
 
 const path = Astro.url.pathname;
-const nav = [
+const nav: { label: string; href: string; wide?: boolean }[] = [
   { label: 'work', href: '/#work' },
+  { label: 'projects', href: '/#projects' },
   { label: 'writing', href: '/writing/' },
   { label: 'thinking', href: '/thinking/' },
-  ...(SITE.cv ? [{ label: 'cv', href: SITE.cv }] : []),
-  { label: 'contact', href: `mailto:${SITE.email}` },
+  // On phones these two stay in the home page links and the footer.
+  ...(SITE.cv ? [{ label: 'cv', href: SITE.cv, wide: true }] : []),
+  { label: 'contact', href: `mailto:${SITE.email}`, wide: true },
 ];
 ---
 
@@ -21,7 +23,7 @@ const nav = [
       <ul>
         {
           nav.map((item) => (
-            <li>
+            <li class:list={{ wide: item.wide }}>
               <a href={item.href} aria-current={item.href.length > 2 && path.startsWith(item.href) ? 'page' : undefined}>
                 {item.label}
               </a>

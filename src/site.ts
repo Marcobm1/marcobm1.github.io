@@ -32,7 +32,7 @@ export const BIO = [
 // Leave empty to hide the "Currently" box.
 export const NOW: string[] = [];
 
-// "Work" section: research, projects and roles. Newest first.
+// "Work" section: research and roles. Newest first.
 export const WORK: {
   title: string;
   role: string;
@@ -52,14 +52,12 @@ export const WORK: {
     role: 'Apart Research hackathon',
     when: 'Dec 2026',
     summary: 'Exploring honeypots that not only detect AI agents but help attribute who controls them.',
-    href: 'https://github.com/Marcobm1/apart-agent-attribution-2026',
   },
   {
     title: 'Threat Intelligence & Threat Modelling sprint',
     role: 'Apart Research hackathon',
     when: 'Dec 2026',
     summary: 'Threat intelligence and threat modelling work for the Apart Research sprint.',
-    href: 'https://github.com/Marcobm1/apart-threat-intel-2026',
   },
   {
     title: 'Security operations',
@@ -67,6 +65,54 @@ export const WORK: {
     when: '2024 –',
     summary:
       'Incident detection and response, vulnerability analysis, threat intelligence and deployment of EDR and security tooling.',
+  },
+];
+
+// "Projects" section: public things people can open or run. The first one with
+// an image is shown large. Put images in public/projects/ (1680 px wide, .webp).
+export const PROJECTS: {
+  title: string;
+  kind: string;
+  when: string;
+  summary: string;
+  image?: { src: string; alt: string; width: number; height: number };
+  links: { label: string; href: string }[];
+}[] = [
+  {
+    title: 'Town Hall',
+    kind: 'Python library and web app · Open source',
+    when: 'Nov 2026 –',
+    summary:
+      'A debate room for AI models. Each one answers on its own, then they critique each other and a moderator writes the conclusion. You can step in at any point, or add it to your own agent. The online demo uses scripted replies.',
+    image: {
+      src: '/projects/townhall.webp',
+      alt: 'A finished Town Hall debate about retrying chat messages, with replies from Codex and Claude and a highlighted conclusion.',
+      width: 1680,
+      height: 974,
+    },
+    links: [
+      { label: 'Try the demo', href: 'https://marcobm1.github.io/townhall/' },
+      { label: 'Code', href: 'https://github.com/Marcobm1/townhall' },
+    ],
+  },
+  {
+    title: 'Baton',
+    kind: 'Self-hosted web app · Open source',
+    when: 'Nov 2026 –',
+    summary:
+      'A shared hub for people who work with several AI agents. Every repository keeps a short status file, and Baton shows them together with the usage left in each AI plan.',
+    links: [{ label: 'Code', href: 'https://github.com/Marcobm1/baton' }],
+  },
+  {
+    title: 'AI Safety Web',
+    kind: 'Website · Updated daily',
+    when: 'Sep 2026 –',
+    summary:
+      'AI safety news and new papers collected every day, with a hand-picked library and a reading path for newcomers.',
+    links: [
+      { label: 'Visit', href: 'https://marcobm1.github.io/AiSafetyWeb/' },
+      { label: 'Code', href: 'https://github.com/Marcobm1/AiSafetyWeb' },
+    ],
   },
 ];
 

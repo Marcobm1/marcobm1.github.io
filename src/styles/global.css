@@ -111,6 +111,21 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 450; line-height: 1.15; let
 .edu-list strong { font-weight: 500; }
 .where { display: block; font-size: 0.92rem; color: var(--mid); }
 
+/* Projects */
+.section[id] { scroll-margin-top: 3.5rem; }
+.project-list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem clamp(1.5rem, 5vw, 3rem); }
+.project-list li { min-width: 0; }
+.project-list .featured { grid-column: 1 / -1; }
+.shot { display: block; margin-bottom: 1.4rem; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: #fff; }
+.shot:hover { border-color: var(--accent); }
+.shot img { width: 100%; }
+.project-list h3 { font-size: 1.3rem; }
+.project-list .featured h3 { font-size: 1.6rem; }
+.project-list .summary { margin: 0; max-width: var(--text-w); color: var(--soft); }
+.project-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 0.75rem 0 0; font-family: var(--mono); font-size: 0.82rem; }
+.project-links a { color: var(--accent); text-decoration: none; padding: 0.2rem 0; }
+.project-links a:hover { color: var(--accent-hover); text-decoration: underline; }
+
 /* Post lists */
 .post-list { list-style: none; margin: 0 0 1.5rem; padding: 0; }
 .post-list li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1.5rem; padding: 1.1rem 0; border-top: 1px solid var(--rule); }
@@ -155,6 +170,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 450; line-height: 1.15; let
 /* ---------- Mobile ---------- */
 @media (max-width: 680px) {
   .brand-name { display: none; }
+  .site-header li.wide { display: none; }
+  .project-list { grid-template-columns: minmax(0, 1fr); }
   .site-header ul { gap: 0.85rem; }
   .site-header nav a { font-size: 0.78rem; }
   .hero { grid-template-columns: 1fr; gap: 1.25rem; }
