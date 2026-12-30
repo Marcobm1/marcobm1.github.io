@@ -85,10 +85,10 @@ export const PROJECTS: {
     summary:
       'A debate room for AI models. Each one answers on its own, then they critique each other and a moderator writes the conclusion. You can step in at any point, or add it to your own agent. The online demo uses scripted replies.',
     image: {
-      src: '/projects/townhall-debate.webp',
-      alt: 'A finished Town Hall debate about retrying chat messages, with a critique from Claude and the highlighted conclusion.',
+      src: '/projects/townhall-three-models.webp',
+      alt: 'A Town Hall debate about retrying chat messages. Gemini, Codex and Claude each give a reply, and the shared conclusion is highlighted below.',
       width: 1120,
-      height: 1024,
+      height: 1530,
     },
     links: [
       { label: 'Try the demo', href: 'https://marcobm1.github.io/townhall/' },

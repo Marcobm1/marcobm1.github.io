@@ -114,7 +114,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 450; line-height: 1.15; let
 /* Projects */
 .section[id] { scroll-margin-top: 3.5rem; }
 .project-list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; gap: 2.5rem; }
-.project-list .has-shot { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; }
+.project-list .has-shot { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 2.5rem); align-items: start; }
 .project-list h3 { font-size: 1.6rem; }
 .project-list .summary { margin: 0; max-width: var(--text-w); color: var(--soft); }
 .shot { display: block; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: #fff; }
