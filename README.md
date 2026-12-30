@@ -49,6 +49,14 @@ Todo está en **`src/site.ts`**. No hace falta tocar las plantillas.
 - **Foto:** guárdala como `public/photo.jpg` y pon `photo: '/photo.jpg'` en `site.ts`.
 - **CV:** guárdalo como `public/cv.pdf`. Lo que haya en `public/` se publica tal cual.
 
+## Añadir un proyecto
+
+Añade un bloque a `PROJECTS` en `src/site.ts` con título, tipo, fecha, resumen y
+enlaces. El primero que tenga `image` sale en grande. Guarda la captura en
+`public/projects/` como `.webp` de unos 1680 px de ancho: pesa mucho menos que un
+PNG y se ve nítida en pantallas de alta densidad. Pon solo proyectos públicos,
+porque un enlace a un repo privado da un 404 a quien te visita.
+
 ## Cómo está construida (y por qué)
 
 ```

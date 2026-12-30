@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
-import { SITE, BIO, NOW, WORK, EDUCATION } from '../site';
+import ProjectList from '../components/ProjectList.astro';
+import { SITE, BIO, NOW, WORK, PROJECTS, EDUCATION } from '../site';
 import { getListing } from '../lib/posts';
 
 const writing = (await getListing('articles')).slice(0, 3);
@@ -82,6 +83,16 @@ const initials = SITE.name
       }
     </ul>
   </section>
+
+  {
+    PROJECTS.length > 0 && (
+      <section class="wrap section" id="projects">
+        <h2>Projects</h2>
+        <p class="section-intro">Things I build that you can open, run or reuse.</p>
+        <ProjectList />
+      </section>
+    )
+  }
 
   <section class="wrap section" id="writing">
     <div class="section-head">
