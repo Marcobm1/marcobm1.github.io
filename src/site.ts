@@ -48,18 +48,6 @@ export const WORK: {
       'Which signals do LLM agents use to recognise a honeypot? Building on the LLM Agent Honeypot (Reworr, 2024).',
   },
   {
-    title: 'Agent Attribution sprint',
-    role: 'Apart Research hackathon',
-    when: 'Dec 2026',
-    summary: 'Exploring honeypots that not only detect AI agents but help attribute who controls them.',
-  },
-  {
-    title: 'Threat Intelligence & Threat Modelling sprint',
-    role: 'Apart Research hackathon',
-    when: 'Dec 2026',
-    summary: 'Threat intelligence and threat modelling work for the Apart Research sprint.',
-  },
-  {
     title: 'Security operations',
     role: 'Cybersecurity engineer · SOC',
     when: '2024 –',
