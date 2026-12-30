@@ -113,16 +113,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 450; line-height: 1.15; let
 
 /* Projects */
 .section[id] { scroll-margin-top: 3.5rem; }
-.project-list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem clamp(1.5rem, 5vw, 3rem); }
-.project-list li { min-width: 0; }
-.project-list .featured { grid-column: 1 / -1; }
-.shot { display: block; margin-bottom: 1.4rem; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: #fff; }
+.project-list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; gap: 2.5rem; }
+.project-list .has-shot { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; }
+.project-list h3 { font-size: 1.6rem; }
+.project-list .summary { margin: 0; max-width: var(--text-w); color: var(--soft); }
+.shot { display: block; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: #fff; }
 .shot:hover { border-color: var(--accent); }
 .shot img { width: 100%; }
-.project-list h3 { font-size: 1.3rem; }
-.project-list .featured h3 { font-size: 1.6rem; }
-.project-list .summary { margin: 0; max-width: var(--text-w); color: var(--soft); }
-.project-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 0.75rem 0 0; font-family: var(--mono); font-size: 0.82rem; }
+.project-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.25rem; margin: 0.75rem 0 0; font-family: var(--mono); font-size: 0.82rem; }
 .project-links a { color: var(--accent); text-decoration: none; padding: 0.2rem 0; }
 .project-links a:hover { color: var(--accent-hover); text-decoration: underline; }
 
@@ -171,7 +169,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 450; line-height: 1.15; let
 @media (max-width: 680px) {
   .brand-name { display: none; }
   .site-header li.wide { display: none; }
-  .project-list { grid-template-columns: minmax(0, 1fr); }
+  .project-list .has-shot { grid-template-columns: minmax(0, 1fr); }
   .site-header ul { gap: 0.85rem; }
   .site-header nav a { font-size: 0.78rem; }
   .hero { grid-template-columns: 1fr; gap: 1.25rem; }

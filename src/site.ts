@@ -68,8 +68,8 @@ export const WORK: {
   },
 ];
 
-// "Projects" section: public things people can open or run. The first one with
-// an image is shown large. Put images in public/projects/ (1680 px wide, .webp).
+// "Projects" section: public things people can open or run. An image sits to
+// the right of the text. Put images in public/projects/ (1120 px wide, .webp).
 export const PROJECTS: {
   title: string;
   kind: string;
@@ -85,33 +85,14 @@ export const PROJECTS: {
     summary:
       'A debate room for AI models. Each one answers on its own, then they critique each other and a moderator writes the conclusion. You can step in at any point, or add it to your own agent. The online demo uses scripted replies.',
     image: {
-      src: '/projects/townhall.webp',
-      alt: 'A finished Town Hall debate about retrying chat messages, with replies from Codex and Claude and a highlighted conclusion.',
-      width: 1680,
-      height: 974,
+      src: '/projects/townhall-debate.webp',
+      alt: 'A finished Town Hall debate about retrying chat messages, with a critique from Claude and the highlighted conclusion.',
+      width: 1120,
+      height: 1024,
     },
     links: [
       { label: 'Try the demo', href: 'https://marcobm1.github.io/townhall/' },
       { label: 'Code', href: 'https://github.com/Marcobm1/townhall' },
-    ],
-  },
-  {
-    title: 'Baton',
-    kind: 'Self-hosted web app · Open source',
-    when: 'Nov 2026 –',
-    summary:
-      'A shared hub for people who work with several AI agents. Every repository keeps a short status file, and Baton shows them together with the usage left in each AI plan.',
-    links: [{ label: 'Code', href: 'https://github.com/Marcobm1/baton' }],
-  },
-  {
-    title: 'AI Safety Web',
-    kind: 'Website · Updated daily',
-    when: 'Sep 2026 –',
-    summary:
-      'AI safety news and new papers collected every day, with a hand-picked library and a reading path for newcomers.',
-    links: [
-      { label: 'Visit', href: 'https://marcobm1.github.io/AiSafetyWeb/' },
-      { label: 'Code', href: 'https://github.com/Marcobm1/AiSafetyWeb' },
     ],
   },
 ];

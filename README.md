@@ -52,8 +52,8 @@ Todo está en **`src/site.ts`**. No hace falta tocar las plantillas.
 ## Añadir un proyecto
 
 Añade un bloque a `PROJECTS` en `src/site.ts` con título, tipo, fecha, resumen y
-enlaces. El primero que tenga `image` sale en grande. Guarda la captura en
-`public/projects/` como `.webp` de unos 1680 px de ancho: pesa mucho menos que un
+enlaces. Si tiene `image`, la captura sale a la derecha del texto. Guarda la captura en
+`public/projects/` como `.webp` de unos 1120 px de ancho: pesa mucho menos que un
 PNG y se ve nítida en pantallas de alta densidad. Pon solo proyectos públicos,
 porque un enlace a un repo privado da un 404 a quien te visita.
 

@@ -13,7 +13,7 @@ links:
 ---
 
 ## Hecho recientemente
-- 2026-12-30: sección Projects con Town Hall, Baton y AI Safety Web; quitados dos enlaces de Work que daban 404.
+- 2026-12-30: sección Projects con Town Hall; quitados dos enlaces de Work que daban 404.
 - 2026-12-08: comprobaciones previas al push para Baton (`.baton/preflight.json`).
 - 2026-12-04: dada de alta en Huo (este STATUS.md, AGENTS.md y copia local en el PC).
 - 2026-12-01: publicada con Astro + GitHub Pages; bio, Work, Education, Writing, Thinking y CV Europass.
@@ -33,6 +33,7 @@ links:
 - Ninguno
 
 ## Decisiones
+- 2026-12-30 (Marco): de momento, en Projects solo sale Town Hall, con la captura a la derecha.
 - 2026-12-30: Projects enseña solo proyectos públicos que se puedan abrir o ejecutar; los datos están en `src/site.ts`.
 - 2026-12-01: web estática con Astro en GitHub Pages; se despliega sola con GitHub Actions en cada push a `main`.
 - 2026-12-01: sin nombres de empresas ni del TFM en la web (sí en el CV).
@@ -40,6 +41,7 @@ links:
 - 2026-12-01: CV Europass en inglés (`public/cv.pdf`), sin foto ni teléfono.
 
 ## Registro
+- 2026-12-30 (claude-code): Projects pasa a enseñar solo Town Hall, con texto a la izquierda y captura a la derecha.
 - 2026-12-30 (claude-code): sección Projects en la portada y en el menú. Build, 4 anchos (320 a 1280 px) y cero peticiones externas comprobados.
 - 2026-12-08 (claude-code): GN-187: añadido `.baton/preflight.json` (npm run build + baton check STATUS.md).
 - 2026-12-04 (claude-code): STATUS.md y AGENTS.md creados para darla de alta en Huo.
